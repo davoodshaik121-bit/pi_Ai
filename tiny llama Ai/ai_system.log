@@ -1,0 +1,200 @@
+2025-09-13 22:26:12,332 - __main__ - INFO - Initializing AI System...
+2025-09-13 22:26:12,390 - __main__ - INFO - Database tables created
+2025-09-13 22:26:14,459 - ollama_client - INFO - Model tinyllama availability: False
+2025-09-13 22:26:14,465 - __main__ - INFO - Tiny Llama model not found, attempting to pull...
+2025-09-13 22:26:14,468 - ollama_client - INFO - Pulling model: tinyllama
+2025-09-13 22:26:27,207 - ollama_client - INFO - Successfully pulled model: tinyllama
+2025-09-13 22:26:27,214 - __main__ - INFO - Tiny Llama model pulled successfully
+2025-09-13 22:26:27,218 - scheduler - INFO - Scheduled tasks configured:
+2025-09-13 22:26:27,221 - scheduler - INFO - - Web crawling: every 6 hours
+2025-09-13 22:26:27,224 - scheduler - INFO - - Fine-tuning: every 168 hours
+2025-09-13 22:26:27,227 - scheduler - INFO - - Maintenance: daily at 02:00
+2025-09-13 22:26:27,231 - scheduler - INFO - Running initial web crawling
+2025-09-13 22:26:27,235 - scheduler - INFO - Starting scheduled web crawling
+2025-09-13 22:26:31,372 - free_web_scraper - ERROR - Error scraping RSS feed https://rss.cnn.com/rss/edition.rss: HTTPSConnectionPool(host='rss.cnn.com', port=443): Max retries exceeded with url: /rss/edition.rss (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2025-09-13 22:26:34,250 - free_web_scraper - INFO - Scraped 5 articles from https://feeds.bbci.co.uk/news/technology/rss.xml
+2025-09-13 22:26:38,642 - free_web_scraper - INFO - Scraped 5 articles from https://techcrunch.com/feed/
+2025-09-13 22:26:42,456 - free_web_scraper - INFO - Scraped 0 articles from https://www.reddit.com/r/artificial/.rss
+2025-09-13 22:26:44,017 - free_web_scraper - INFO - Scraped 7 posts from Reddit AI
+2025-09-13 22:26:45,996 - free_web_scraper - INFO - Scraped 10 articles from Hacker News
+2025-09-13 22:26:46,013 - free_web_scraper - INFO - Free crawling completed. Stored 0 new articles.
+2025-09-13 22:26:46,019 - scheduler - INFO - Web crawling completed. Found 0 new articles
+2025-09-13 22:26:46,026 - fine_tuning - INFO - Fine-tuning check - Unprocessed: 0, Unused training: 0, Should tune: False
+2025-09-13 22:26:46,030 - scheduler - INFO - Scheduler started successfully
+2025-09-13 22:26:46,033 - __main__ - INFO - Starting API server on 0.0.0.0:8000
+2025-09-13 22:26:46,182 - api_server - INFO - Starting AI system API server
+2025-09-13 22:26:48,241 - ollama_client - INFO - Model tinyllama availability: False
+2025-09-13 22:26:48,247 - api_server - WARNING - Model tinyllama not available, attempting to pull...
+2025-09-13 22:26:48,250 - ollama_client - INFO - Pulling model: tinyllama
+2025-09-13 22:26:52,855 - ollama_client - INFO - Successfully pulled model: tinyllama
+2025-09-13 22:27:27,836 - __main__ - INFO - Initializing AI System...
+2025-09-13 22:27:27,844 - __main__ - INFO - Database tables created
+2025-09-13 22:27:29,883 - ollama_client - INFO - Model tinyllama availability: False
+2025-09-13 22:27:29,888 - __main__ - INFO - Tiny Llama model not found, attempting to pull...
+2025-09-13 22:27:29,891 - ollama_client - INFO - Pulling model: tinyllama
+2025-09-13 22:27:33,986 - ollama_client - INFO - Successfully pulled model: tinyllama
+2025-09-13 22:27:33,993 - __main__ - INFO - Tiny Llama model pulled successfully
+2025-09-13 22:27:33,996 - scheduler - INFO - Scheduled tasks configured:
+2025-09-13 22:27:33,999 - scheduler - INFO - - Web crawling: every 6 hours
+2025-09-13 22:27:34,003 - scheduler - INFO - - Fine-tuning: every 168 hours
+2025-09-13 22:27:34,008 - scheduler - INFO - - Maintenance: daily at 02:00
+2025-09-13 22:27:34,010 - scheduler - INFO - Running initial web crawling
+2025-09-13 22:27:34,013 - scheduler - INFO - Starting scheduled web crawling
+2025-09-13 22:27:34,982 - free_web_scraper - ERROR - Error scraping RSS feed https://rss.cnn.com/rss/edition.rss: HTTPSConnectionPool(host='rss.cnn.com', port=443): Max retries exceeded with url: /rss/edition.rss (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2025-09-13 22:27:42,263 - free_web_scraper - INFO - Scraped 5 articles from https://feeds.bbci.co.uk/news/technology/rss.xml
+2025-09-13 22:27:44,849 - free_web_scraper - INFO - Scraped 5 articles from https://techcrunch.com/feed/
+2025-09-13 22:27:47,883 - free_web_scraper - INFO - Scraped 0 articles from https://www.reddit.com/r/artificial/.rss
+2025-09-13 22:27:49,398 - free_web_scraper - INFO - Scraped 7 posts from Reddit AI
+2025-09-13 22:27:50,423 - free_web_scraper - INFO - Scraped 10 articles from Hacker News
+2025-09-13 22:27:50,438 - free_web_scraper - INFO - Free crawling completed. Stored 0 new articles.
+2025-09-13 22:27:50,443 - scheduler - INFO - Web crawling completed. Found 0 new articles
+2025-09-13 22:27:50,454 - fine_tuning - INFO - Fine-tuning check - Unprocessed: 0, Unused training: 0, Should tune: False
+2025-09-13 22:27:50,466 - scheduler - INFO - Scheduler started successfully
+2025-09-13 22:27:50,474 - __main__ - INFO - Starting API server on 0.0.0.0:8000
+2025-09-13 22:27:50,520 - api_server - INFO - Starting AI system API server
+2025-09-13 22:27:52,565 - ollama_client - INFO - Model tinyllama availability: False
+2025-09-13 22:27:52,571 - api_server - WARNING - Model tinyllama not available, attempting to pull...
+2025-09-13 22:27:52,575 - ollama_client - INFO - Pulling model: tinyllama
+2025-09-13 22:27:55,835 - ollama_client - INFO - Successfully pulled model: tinyllama
+2025-09-13 22:28:02,014 - scheduler - INFO - Scheduler stopped
+2025-09-13 22:33:38,142 - scheduler - INFO - Scheduler stopped
+2025-09-13 22:35:30,742 - main - INFO - Initializing AI System...
+2025-09-13 22:35:30,754 - main - INFO - Database tables created
+2025-09-13 22:35:32,800 - ollama_client - INFO - Model tinyllama availability: False
+2025-09-13 22:35:32,805 - main - INFO - Tiny Llama model not found, attempting to pull...
+2025-09-13 22:35:32,808 - ollama_client - INFO - Pulling model: tinyllama
+2025-09-13 22:35:40,438 - ollama_client - INFO - Successfully pulled model: tinyllama
+2025-09-13 22:35:40,444 - main - INFO - Tiny Llama model pulled successfully
+2025-09-13 22:35:40,448 - scheduler - INFO - Scheduled tasks configured:
+2025-09-13 22:35:40,452 - scheduler - INFO - - Web crawling: every 6 hours
+2025-09-13 22:35:40,455 - scheduler - INFO - - Fine-tuning: every 168 hours
+2025-09-13 22:35:40,457 - scheduler - INFO - - Maintenance: daily at 02:00
+2025-09-13 22:35:40,461 - scheduler - INFO - Running initial web crawling
+2025-09-13 22:35:40,471 - scheduler - INFO - Starting scheduled web crawling
+2025-09-13 22:35:41,018 - free_web_scraper - ERROR - Error scraping RSS feed https://rss.cnn.com/rss/edition.rss: HTTPSConnectionPool(host='rss.cnn.com', port=443): Max retries exceeded with url: /rss/edition.rss (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2025-09-13 22:35:44,178 - free_web_scraper - INFO - Scraped 5 articles from https://feeds.bbci.co.uk/news/technology/rss.xml
+2025-09-13 22:35:46,197 - free_web_scraper - INFO - Scraped 5 articles from https://techcrunch.com/feed/
+2025-09-13 22:35:48,767 - free_web_scraper - INFO - Scraped 0 articles from https://www.reddit.com/r/artificial/.rss
+2025-09-13 22:35:50,257 - free_web_scraper - INFO - Scraped 7 posts from Reddit AI
+2025-09-13 22:35:51,376 - free_web_scraper - INFO - Scraped 10 articles from Hacker News
+2025-09-13 22:35:51,388 - free_web_scraper - INFO - Free crawling completed. Stored 0 new articles.
+2025-09-13 22:35:51,392 - scheduler - INFO - Web crawling completed. Found 0 new articles
+2025-09-13 22:35:51,400 - fine_tuning - INFO - Fine-tuning check - Unprocessed: 0, Unused training: 0, Should tune: False
+2025-09-13 22:35:51,404 - scheduler - INFO - Scheduler started successfully
+2025-09-13 22:35:51,407 - main - INFO - Starting API server on 0.0.0.0:8000
+2025-09-13 22:35:51,440 - api_server - INFO - Starting AI system API server
+2025-09-13 22:35:53,473 - ollama_client - INFO - Model tinyllama availability: False
+2025-09-13 22:35:53,480 - api_server - WARNING - Model tinyllama not available, attempting to pull...
+2025-09-13 22:35:53,483 - ollama_client - INFO - Pulling model: tinyllama
+2025-09-13 22:35:56,952 - ollama_client - INFO - Successfully pulled model: tinyllama
+2025-09-13 22:36:56,717 - scheduler - INFO - Scheduler stopped
+2025-09-13 22:38:43,859 - __main__ - INFO - Initializing AI System...
+2025-09-13 22:38:43,865 - __main__ - INFO - Database tables created
+2025-09-13 22:38:45,919 - ollama_client - INFO - Model tinyllama availability: False
+2025-09-13 22:38:45,924 - __main__ - INFO - Tiny Llama model not found, attempting to pull...
+2025-09-13 22:38:45,927 - ollama_client - INFO - Pulling model: tinyllama
+2025-09-13 22:38:58,313 - ollama_client - INFO - Successfully pulled model: tinyllama
+2025-09-13 22:38:58,316 - __main__ - INFO - Tiny Llama model pulled successfully
+2025-09-13 22:38:58,319 - scheduler - INFO - Scheduled tasks configured:
+2025-09-13 22:38:58,321 - scheduler - INFO - - Web crawling: every 6 hours
+2025-09-13 22:38:58,324 - scheduler - INFO - - Fine-tuning: every 168 hours
+2025-09-13 22:38:58,328 - scheduler - INFO - - Maintenance: daily at 02:00
+2025-09-13 22:38:58,330 - scheduler - INFO - Running initial web crawling
+2025-09-13 22:38:58,333 - scheduler - INFO - Starting scheduled web crawling
+2025-09-13 22:39:20,396 - free_web_scraper - ERROR - Error scraping RSS feed https://rss.cnn.com/rss/edition.rss: HTTPSConnectionPool(host='rss.cnn.com', port=443): Read timed out. (read timeout=10)
+2025-09-13 22:39:32,745 - free_web_scraper - INFO - Scraped 5 articles from https://feeds.bbci.co.uk/news/technology/rss.xml
+2025-09-13 22:39:35,195 - free_web_scraper - INFO - Scraped 5 articles from https://techcrunch.com/feed/
+2025-09-13 22:39:40,890 - free_web_scraper - INFO - Scraped 0 articles from https://www.reddit.com/r/artificial/.rss
+2025-09-13 22:39:43,660 - free_web_scraper - INFO - Scraped 7 posts from Reddit AI
+2025-09-13 22:39:48,181 - free_web_scraper - INFO - Scraped 10 articles from Hacker News
+2025-09-13 22:39:48,195 - free_web_scraper - INFO - Free crawling completed. Stored 0 new articles.
+2025-09-13 22:39:48,199 - scheduler - INFO - Web crawling completed. Found 0 new articles
+2025-09-13 22:39:48,208 - fine_tuning - INFO - Fine-tuning check - Unprocessed: 0, Unused training: 0, Should tune: False
+2025-09-13 22:39:48,211 - scheduler - INFO - Scheduler started successfully
+2025-09-13 22:39:48,216 - __main__ - INFO - Starting API server on 127.0.0.1:8000
+2025-09-13 22:39:48,244 - api_server - INFO - Starting AI system API server
+2025-09-13 22:39:50,278 - ollama_client - INFO - Model tinyllama availability: False
+2025-09-13 22:39:50,283 - api_server - WARNING - Model tinyllama not available, attempting to pull...
+2025-09-13 22:39:50,286 - ollama_client - INFO - Pulling model: tinyllama
+2025-09-13 22:39:59,866 - ollama_client - INFO - Successfully pulled model: tinyllama
+2025-09-13 22:40:47,325 - ollama_client - INFO - Model tinyllama availability: False
+2025-09-13 22:45:20,639 - ollama_client - INFO - Model tinyllama availability: False
+2025-09-13 22:45:22,696 - api_server - INFO - Processing query: What is artificial intelligence?...
+2025-09-13 22:45:26,634 - ollama_client - INFO - Generated response for prompt: What is artificial intelligence?...
+2025-09-13 22:46:49,144 - scheduler - INFO - Scheduler stopped
+2025-09-13 23:17:02,471 - __main__ - INFO - Initializing AI System...
+2025-09-13 23:17:02,483 - __main__ - INFO - Database tables created
+2025-09-13 23:17:04,537 - ollama_client - INFO - Model tinyllama:latest availability: True
+2025-09-13 23:17:04,544 - ollama_client - INFO - Available models: ['tinyllama:latest']
+2025-09-13 23:17:04,547 - __main__ - INFO - Tiny Llama model is available
+2025-09-13 23:17:04,550 - scheduler - INFO - Scheduled tasks configured:
+2025-09-13 23:17:04,553 - scheduler - INFO - - Web crawling: every 6 hours
+2025-09-13 23:17:04,557 - scheduler - INFO - - Fine-tuning: every 168 hours
+2025-09-13 23:17:04,560 - scheduler - INFO - - Maintenance: daily at 02:00
+2025-09-13 23:17:04,564 - scheduler - INFO - Running initial web crawling
+2025-09-13 23:17:04,568 - scheduler - INFO - Starting scheduled web crawling
+2025-09-13 23:17:05,194 - free_web_scraper - ERROR - Error scraping RSS feed https://rss.cnn.com/rss/edition.rss: HTTPSConnectionPool(host='rss.cnn.com', port=443): Max retries exceeded with url: /rss/edition.rss (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2025-09-13 23:17:07,225 - free_web_scraper - INFO - Scraped 5 articles from https://feeds.bbci.co.uk/news/technology/rss.xml
+2025-09-13 23:17:08,872 - free_web_scraper - INFO - Scraped 5 articles from https://techcrunch.com/feed/
+2025-09-13 23:17:11,709 - free_web_scraper - INFO - Scraped 0 articles from https://www.reddit.com/r/artificial/.rss
+2025-09-13 23:17:13,349 - free_web_scraper - INFO - Scraped 6 posts from Reddit AI
+2025-09-13 23:17:14,583 - free_web_scraper - INFO - Scraped 10 articles from Hacker News
+2025-09-13 23:17:14,600 - free_web_scraper - INFO - Free crawling completed. Stored 0 new articles.
+2025-09-13 23:17:14,603 - scheduler - INFO - Web crawling completed. Found 0 new articles
+2025-09-13 23:17:14,611 - fine_tuning - INFO - Fine-tuning check - Unprocessed: 0, Unused training: 0, Should tune: False
+2025-09-13 23:17:14,616 - scheduler - INFO - Scheduler started successfully
+2025-09-13 23:17:14,621 - __main__ - INFO - Starting API server on 127.0.0.1:8000
+2025-09-13 23:17:14,652 - api_server - INFO - Starting AI system API server
+2025-09-13 23:17:16,714 - ollama_client - INFO - Model tinyllama:latest availability: True
+2025-09-13 23:17:16,719 - ollama_client - INFO - Available models: ['tinyllama:latest']
+2025-09-13 23:25:56,233 - __main__ - INFO - Initializing AI System...
+2025-09-13 23:25:56,243 - __main__ - INFO - Database tables created
+2025-09-13 23:25:58,276 - ollama_client - INFO - Model tinyllama:latest availability: True
+2025-09-13 23:25:58,283 - ollama_client - INFO - Available models: ['tinyllama:latest']
+2025-09-13 23:25:58,288 - __main__ - INFO - Tiny Llama model is available
+2025-09-13 23:25:58,291 - scheduler - INFO - Scheduled tasks configured:
+2025-09-13 23:25:58,295 - scheduler - INFO - - Web crawling: every 6 hours
+2025-09-13 23:25:58,298 - scheduler - INFO - - Fine-tuning: every 168 hours
+2025-09-13 23:25:58,302 - scheduler - INFO - - Maintenance: daily at 02:00
+2025-09-13 23:25:58,305 - scheduler - INFO - Running initial web crawling
+2025-09-13 23:25:58,309 - scheduler - INFO - Starting scheduled web crawling
+2025-09-13 23:26:00,863 - free_web_scraper - ERROR - Error scraping RSS feed https://rss.cnn.com/rss/edition.rss: HTTPSConnectionPool(host='rss.cnn.com', port=443): Max retries exceeded with url: /rss/edition.rss (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2025-09-13 23:26:04,679 - free_web_scraper - INFO - Scraped 5 articles from https://feeds.bbci.co.uk/news/technology/rss.xml
+2025-09-13 23:26:06,753 - free_web_scraper - INFO - Scraped 5 articles from https://techcrunch.com/feed/
+2025-09-13 23:26:10,756 - free_web_scraper - INFO - Scraped 0 articles from https://www.reddit.com/r/artificial/.rss
+2025-09-13 23:26:12,465 - free_web_scraper - INFO - Scraped 6 posts from Reddit AI
+2025-09-13 23:26:14,304 - free_web_scraper - INFO - Scraped 10 articles from Hacker News
+2025-09-13 23:26:14,319 - free_web_scraper - INFO - Free crawling completed. Stored 0 new articles.
+2025-09-13 23:26:14,323 - scheduler - INFO - Web crawling completed. Found 0 new articles
+2025-09-13 23:26:14,333 - fine_tuning - INFO - Fine-tuning check - Unprocessed: 0, Unused training: 0, Should tune: False
+2025-09-13 23:26:14,339 - scheduler - INFO - Scheduler started successfully
+2025-09-13 23:26:14,344 - __main__ - INFO - Starting API server on 127.0.0.1:8000
+2025-09-13 23:26:14,405 - api_server - INFO - Starting AI system API server
+2025-09-13 23:26:16,448 - ollama_client - INFO - Model tinyllama:latest availability: True
+2025-09-13 23:26:16,454 - ollama_client - INFO - Available models: ['tinyllama:latest']
+2025-09-13 23:34:29,268 - scheduler - INFO - Scheduler stopped
+2025-09-13 23:34:40,795 - __main__ - INFO - Initializing AI System...
+2025-09-13 23:34:40,805 - __main__ - INFO - Database tables created
+2025-09-13 23:34:42,859 - ollama_client - INFO - Model tinyllama:latest availability: True
+2025-09-13 23:34:42,865 - ollama_client - INFO - Available models: ['tinyllama:latest']
+2025-09-13 23:34:42,869 - __main__ - INFO - Tiny Llama model is available
+2025-09-13 23:34:42,873 - scheduler - INFO - Scheduled tasks configured:
+2025-09-13 23:34:42,876 - scheduler - INFO - - Web crawling: every 6 hours
+2025-09-13 23:34:42,881 - scheduler - INFO - - Fine-tuning: every 168 hours
+2025-09-13 23:34:42,884 - scheduler - INFO - - Maintenance: daily at 02:00
+2025-09-13 23:34:42,888 - scheduler - INFO - Running initial web crawling
+2025-09-13 23:34:42,892 - scheduler - INFO - Starting scheduled web crawling
+2025-09-13 23:34:45,001 - free_web_scraper - ERROR - Error scraping RSS feed https://rss.cnn.com/rss/edition.rss: HTTPSConnectionPool(host='rss.cnn.com', port=443): Max retries exceeded with url: /rss/edition.rss (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2025-09-13 23:35:01,337 - free_web_scraper - ERROR - Error scraping RSS feed https://feeds.bbci.co.uk/news/technology/rss.xml: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Read timed out.
+2025-09-13 23:35:03,291 - free_web_scraper - INFO - Scraped 5 articles from https://techcrunch.com/feed/
+2025-09-13 23:35:23,469 - free_web_scraper - ERROR - Error scraping RSS feed https://www.reddit.com/r/artificial/.rss: HTTPSConnectionPool(host='www.reddit.com', port=443): Read timed out.
+2025-09-13 23:35:25,919 - free_web_scraper - INFO - Scraped 6 posts from Reddit AI
+2025-09-13 23:35:29,054 - free_web_scraper - INFO - Scraped 10 articles from Hacker News
+2025-09-13 23:35:29,070 - free_web_scraper - INFO - Free crawling completed. Stored 0 new articles.
+2025-09-13 23:35:29,074 - scheduler - INFO - Web crawling completed. Found 0 new articles
+2025-09-13 23:35:29,085 - fine_tuning - INFO - Fine-tuning check - Unprocessed: 0, Unused training: 0, Should tune: False
+2025-09-13 23:35:29,092 - scheduler - INFO - Scheduler started successfully
+2025-09-13 23:35:29,099 - __main__ - INFO - Starting API server on 127.0.0.1:8001
+2025-09-13 23:35:29,186 - api_server - INFO - Starting AI system API server
+2025-09-13 23:35:31,221 - ollama_client - INFO - Model tinyllama:latest availability: True
+2025-09-13 23:35:31,228 - ollama_client - INFO - Available models: ['tinyllama:latest']
